@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "alexmorph",
+  "version": "${version}",
+  "name": "ALEX MORPH",
+  "description": "Custom player morphs with an extensible model import pipeline.",
+  "authors": ["ALEX MORPH Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.alexmorph.AlexMorph"],
+    "client": ["com.alexmorph.client.AlexMorphClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
