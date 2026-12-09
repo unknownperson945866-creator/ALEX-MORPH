@@ -1,0 +1,104 @@
+{
+  "format": "alexmorph:model_v1",
+  "id": "alexmorph:slime",
+  "displayName": "Test Slime",
+  "texture": {
+    "type": "placeholder",
+    "baseColor": "#65D66E",
+    "width": 64,
+    "height": 64
+  },
+  "bones": [
+    {
+      "name": "body",
+      "pivot": [
+        0,
+        8,
+        0
+      ],
+      "cubes": [
+        {
+          "origin": [
+            -4,
+            4,
+            -4
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "name": "inner_core",
+      "parent": "body",
+      "pivot": [
+        0,
+        8,
+        0
+      ],
+      "cubes": [
+        {
+          "origin": [
+            -2,
+            6,
+            -2
+          ],
+          "size": [
+            4,
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "eye_left",
+      "parent": "body",
+      "pivot": [
+        -2,
+        9,
+        -4
+      ],
+      "cubes": [
+        {
+          "origin": [
+            -2,
+            8,
+            -4.5
+          ],
+          "size": [
+            2,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "eye_right",
+      "parent": "body",
+      "pivot": [
+        2,
+        9,
+        -4
+      ],
+      "cubes": [
+        {
+          "origin": [
+            0,
+            8,
+            -4.5
+          ],
+          "size": [
+            2,
+            2,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}
